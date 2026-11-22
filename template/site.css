@@ -228,7 +228,7 @@ main { position: relative; }
 /* ---------- coaches page ---------- */
 .coach-list { display: grid; gap: 2.5rem; }
 .coach { display: grid; gap: 1.25rem; }
-.coach-pic { overflow: hidden; aspect-ratio: 4 / 5; width: min(100%, 22rem); border-radius: var(--r-card) calc(var(--r-card) * 2.2) var(--r-card) calc(var(--r-card) * 2.2); background: #d9dedb; }
+.coach-pic { overflow: hidden; aspect-ratio: 4 / 5; width: min(100%, 18rem); border-radius: var(--r-card) calc(var(--r-card) * 2.2) var(--r-card) calc(var(--r-card) * 2.2); background: #d9dedb; }
 .coach-flip .coach-pic { border-radius: calc(var(--r-card) * 2.2) var(--r-card) calc(var(--r-card) * 2.2) var(--r-card); }
 .coach-pic .photo-missing { height: 100%; border-radius: 0; }
 .coach-text h2 { font-size: clamp(1.6rem, 5vw, 2.1rem); }
