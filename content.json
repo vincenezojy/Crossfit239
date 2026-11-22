@@ -1,0 +1,429 @@
+{
+  "_help": "Every word and fact on the site lives in this file. Anything in [SQUARE BRACKETS] is a blank that still needs a real answer; it shows on the page as a blank so nobody mistakes it for a fact. Photos are file names from photos/web/. Leave a photo blank (\"\") to get a grey box labelled with what belongs there.",
+  "gym": {
+    "name": "CrossFit 239",
+    "town": "Fort Myers",
+    "address": {
+      "street": "3789 Fowler Street",
+      "cityStateZip": "Fort Myers, FL 33901",
+      "landmark": "Across the street from Victory Layne Chevrolet.",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=CrossFit+239+3789+Fowler+Street+Fort+Myers+FL+33901"
+    },
+    "email": "Ryker@crossfit239.com",
+    "phone": "[PHONE]",
+    "scheduleUrl": "https://crossfit239.com/schedule",
+    "instagram": "https://www.instagram.com/crossfit239/",
+    "facebook": "https://www.facebook.com/100493102614305",
+    "yearsAffiliated": 11,
+    "building": "5,000 square feet, with bathrooms and showers."
+  },
+  "reviews": {
+    "rating": 4.9,
+    "count": 57,
+    "source": "Google",
+    "asOf": "Nov 2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=CrossFit+239+3789+Fowler+Street+Fort+Myers+FL+33901",
+    "quotes": [
+      {
+        "text": "[REVIEW QUOTE 1]",
+        "name": "[NAME]"
+      },
+      {
+        "text": "[REVIEW QUOTE 2]",
+        "name": "[NAME]"
+      },
+      {
+        "text": "[REVIEW QUOTE 3]",
+        "name": "[NAME]"
+      }
+    ]
+  },
+  "draftNote": "Draft preview. Not the live site. Anything in [square brackets] still needs Ryker's answer.",
+  "home": {
+    "headline": "Never done CrossFit? Most of us hadn't either.",
+    "headlineOptions": [
+      "Never done CrossFit? Most of us hadn't either.",
+      "Your first class is free. Come see if you like us.",
+      "A hard workout with people who are glad you came."
+    ],
+    "subline": "A friendly CrossFit gym on Fowler Street in Fort Myers. Your first class is free, and a coach walks you through all of it.",
+    "button": "Claim your free class",
+    "heroPhoto": {
+      "file": "d1e9d573-c8c1-4441-8a15-a74e41465fd4.jpg",
+      "alt": "Two members flexing and laughing in front of the Welcome to CrossFit 239 chalkboard"
+    },
+    "dropIn": {
+      "title": "Already do CrossFit? Drop in.",
+      "line": "Visiting Fort Myers or shopping for a new gym. Pick a class and come on by.",
+      "price": "$25 a class or $75 a week",
+      "button": "Book a drop-in"
+    },
+    "firstClass": {
+      "title": "What your first class is like",
+      "intro": "One hour. No test, no tryout. Here is what actually happens.",
+      "steps": [
+        {
+          "title": "Say hi at the door",
+          "text": "A coach meets you, shows you around and asks what you want out of this. Wear whatever you can move in."
+        },
+        {
+          "title": "Learn the moves",
+          "text": "We warm up together, then the coach walks you through every movement with light weight or none at all. Nothing you are not ready for."
+        },
+        {
+          "title": "Do the workout, your way",
+          "text": "Everyone does the same workout, scaled to them. You go at your pace, the coach keeps an eye on you, and people cheer when you finish. That part is real."
+        }
+      ],
+      "button": "Claim your free class"
+    },
+    "schedule": {
+      "title": "Class times",
+      "intro": "Classes are one hour. Pick any one for your free class.",
+      "rows": [
+        {
+          "days": "Monday to Friday",
+          "times": [
+            "6:00am",
+            "8:00am",
+            "9:00am",
+            "5:30pm",
+            "6:30pm"
+          ]
+        },
+        {
+          "days": "Saturday",
+          "times": [
+            "9:00am team workout"
+          ]
+        }
+      ],
+      "openGym": "Open gym: Monday to Friday 6 to 10am and 3 to 7:30pm. Saturday 8 to 10am [SATURDAY HOURS: Google says 10:30].",
+      "scheduleLink": "See this week's live schedule"
+    },
+    "prices": {
+      "title": "Prices",
+      "intro": "Simple, on purpose. Try a class first, then decide.",
+      "plans": [
+        {
+          "name": "Membership",
+          "price": "$139",
+          "per": "a month",
+          "note": "Classes and open gym. The way most people train here."
+        },
+        {
+          "name": "Drop-in",
+          "price": "$25",
+          "per": "a class",
+          "note": "Or $75 for a week. For visitors and anyone passing through."
+        },
+        {
+          "name": "Personal training",
+          "price": "$90",
+          "per": "an hour",
+          "note": "One-on-one or a small group. [PERSONAL TRAINING PRICE: confirm]"
+        }
+      ],
+      "also": "Also on offer: a free first class for anyone local, and an Intro to CrossFit series if you want to learn the movements before joining a class."
+    },
+    "reviewsSection": {
+      "title": "What people say",
+      "link": "Read the reviews on Google"
+    },
+    "coachesTeaser": {
+      "title": "Coaches who remember your name",
+      "text": "Eight coaches who will know your name, your goals and your knee thing by week two.",
+      "button": "Meet the coaches",
+      "faces": [
+        "resized-220910-bhofferphoto-45808.jpg",
+        "sarina-1.jpg",
+        "dan.jpg",
+        "al.jpg"
+      ]
+    },
+    "community": {
+      "title": "It is a gym. It is also a lot of other things.",
+      "text": "Partner workouts on Wednesdays. Teams of three on Saturdays. A beach workout every year, local competitions, races, trivia nights and the occasional dog.",
+      "photos": [
+        {
+          "file": "screen-shot-2023-03-28-at-9-57-47-am.jpg",
+          "alt": "The whole gym gathered for a group photo"
+        },
+        {
+          "file": "turkey-trot-large.jpg",
+          "alt": "Members at the Thanksgiving 5K"
+        },
+        {
+          "file": "dave-and-wynter.jpg",
+          "alt": "Two members in party glasses at the CrossFit Open"
+        },
+        {
+          "file": "d66ff173-b998-4536-8186-b901165262a6.jpg",
+          "alt": "A member and his dog going for a run"
+        },
+        {
+          "file": "screen-shot-2023-03-28-at-11-10-38-am.jpg",
+          "alt": "Members doing the Murph workout on Memorial Day"
+        }
+      ],
+      "events": [
+        "Partner workouts every Wednesday",
+        "Team of three workouts every Saturday",
+        "Annual beach workout",
+        "Local competitions and races",
+        "Trivia nights"
+      ]
+    },
+    "location": {
+      "title": "Find us",
+      "hoursTitle": "Open gym hours",
+      "hours": [
+        {
+          "days": "Monday to Friday",
+          "times": "6 to 10am, 3 to 7:30pm"
+        },
+        {
+          "days": "Saturday",
+          "times": "8 to 10am [SATURDAY HOURS]"
+        },
+        {
+          "days": "Sunday",
+          "times": "Closed"
+        }
+      ],
+      "photo": {
+        "file": "screen-shot-2023-03-28-at-9-59-01-am.jpg",
+        "alt": "The CrossFit 239 building on Fowler Street with its green sign"
+      },
+      "mapButton": "Open in Google Maps"
+    },
+    "form": {
+      "title": "Claim your free class",
+      "intro": "Tell us when you want to come and we will have a coach ready for you. No card, no catch.",
+      "nameLabel": "Your name",
+      "phoneLabel": "Your phone",
+      "classLabel": "Which class do you want to try?",
+      "classOptions": [
+        "Weekday 6:00am",
+        "Weekday 8:00am",
+        "Weekday 9:00am",
+        "Weekday 5:30pm",
+        "Weekday 6:30pm",
+        "Saturday 9:00am team workout",
+        "Not sure yet"
+      ],
+      "experienceLabel": "Have you done CrossFit before?",
+      "experienceOptions": [
+        "New to CrossFit",
+        "Done it before",
+        "Just visiting"
+      ],
+      "button": "Claim my free class",
+      "success": "You are in. Ryker will get back to you [REPLY PROMISE] to confirm your class. Come a few minutes early and we will show you around.",
+      "demoNote": "Demo form. Nothing is sent or stored yet."
+    }
+  },
+  "coachesPage": {
+    "title": "Meet the coaches",
+    "intro": "Our coaches are smart, passionate and dedicated. They are committed to helping our members improve themselves and feel their best, while promoting safety and having fun. Each brings a variety of skill sets and levels of experience, but all share a love for CrossFit and this community.",
+    "note": "[COACH LIST: the current site, CrossFit's directory and this week's schedule disagree. Confirm who coaches now and how Ryker and Sarina should be presented.]",
+    "button": "Claim your free class"
+  },
+  "coaches": [
+    {
+      "name": "Ryker Merrill",
+      "role": "Owner and coach",
+      "photo": "resized-220910-bhofferphoto-45808.jpg",
+      "bio": [
+        "Ryker has a BS in Exercise Physiology, is a CrossFit Level 1 coach and an ACE certified personal trainer.",
+        "He is also a first-time dad, a facial hair enthusiast, and known for having explosive bursts of energy at any given time.",
+        "His favorite thing about CrossFit is the community of support and friendship. The masochism is a close second."
+      ]
+    },
+    {
+      "name": "Sarina \"Sass\" Clark",
+      "role": "Coach",
+      "photo": "sarina-1.jpg",
+      "bio": [
+        "Sarina Clark is a highly skilled and experienced CrossFit coach, dedicated to helping her clients achieve their fitness goals, with over 15 years of experience in the fitness industry.",
+        "As a certified CrossFit Level 1 Trainer, Sarina has a deep understanding of the CrossFit methodology and its principles. She uses her knowledge and expertise to design challenging and effective workouts that push her clients to their limits and help them build strength, endurance and agility.",
+        "Sarina's coaching philosophy is rooted in building a strong mind-body connection, emphasizing the importance of incorporating both physical and mental fitness into training programs. She believes that CrossFit is not just a workout but a lifestyle, and focuses on educating her clients on proper nutrition, recovery and injury prevention.",
+        "In addition to her coaching credentials, Sarina is also an accomplished athlete, having competed in multiple regional CrossFit competitions."
+      ]
+    },
+    {
+      "name": "Dan Cowdin",
+      "role": "Coach",
+      "photo": "dan.jpg",
+      "bio": [
+        "Dan started CrossFit in 2012 and began coaching in 2014. He hasn't stopped since and probably won't stop. His favorite part of coaching is helping people who want to improve. Dan is a CF-L1 coach and has a CrossFit weightlifting certification.",
+        "He loves being able to share CrossFit with his kids, who have been working out alongside him since the very beginning and are now in HIGH SCHOOL, competing in scholastic weightlifting competitions and training at the gym.",
+        "Dan continues to CrossFit because it \"keeps him young\" as he tries to keep up with his hot, younger wife (also a coach at 239 and author of this bio).",
+        "Dan credits his current 500# deadlift PR to \"old man strength,\" adhering to the idea that fitness is for all ages. He coaches on \"Dan Time\". Join an evening class to get in on this joke!"
+      ]
+    },
+    {
+      "name": "Al Cowdin",
+      "role": "Coach",
+      "photo": "al.jpg",
+      "bio": [
+        "Al started CrossFit in 2014 and immediately fell in love with it. She attained L1 certification in 2015, re-certified in 2021, and has been coaching ever since.",
+        "Al loves the CrossFit 239 community and the self-focused competition: am I fitter, faster, stronger than I was last year?",
+        "Her favorite ways to use functional fitness are hiking, sailing, swimming, and speed-walking new cities. She loves traveling!"
+      ]
+    },
+    {
+      "name": "Alex Martenson",
+      "role": "Coach",
+      "photo": "alex-coach-page.jpg",
+      "bio": [
+        "Alex graduated from the University of Wisconsin, Eau Claire with a degree in Human Performance and an emphasis in Rehabilitation Sciences. He founded a USA Weightlifting Barbell Club in 2014, working with a diverse range of clients.",
+        "Alex is certified as an Advanced Sports Performance Coach, helping individuals achieve and surpass fitness and athletic goals. He also worked as a Rehabilitation Technician in the Physical Therapy department at Mayo Clinic.",
+        "Alex practices a unique, comprehensive approach to fitness and health, influenced by experiences in the field of Kinesiology. He competed at Wodapalooza in 2023."
+      ]
+    },
+    {
+      "name": "James Boyd",
+      "role": "Coach",
+      "photo": "screen-shot-2023-04-18-at-11-19-43-am.jpg",
+      "bio": [
+        "James is CF-L1 certified and Olympic Weightlifting certified.",
+        "One of his favorite things about coaching is that he gets to help others achieve their fitness goals. He is happiest in the gym and around those who like to express their fitness. Through CrossFit, James has learned that he loves to compete. He has participated in many types of competitions, such as 5Ks, half and full marathons, weightlifting meets, CrossFit competitions, triathlons, obstacle races and more.",
+        "James wants to share all he has learned with others and help them achieve their fitness goals."
+      ]
+    },
+    {
+      "name": "Dave Shabaz",
+      "role": "Coach",
+      "photo": "dave.jpg",
+      "bio": [
+        "Dave Shabaz is a CF-L2 coach and USAW Level 1 coach with more than a decade of experience in the fitness industry. He also has an M.S. in Human Performance and is a USMC veteran.",
+        "He is known for his dedication to helping his clients achieve their health and fitness goals through challenging and dynamic workouts. With a passion for functional training and an emphasis on proper technique and mindset, Dave loves pushing his clients to reach their full potential.",
+        "He specializes in helping people find higher levels of achievement through fitness, nutrition and sports psychology. Learn more about his approach at The Mind is Primary (@The_Mind_Is_Primary).",
+        "His favorite girl benchmark WOD is Grace and his favorite female athlete is Dani Speegle."
+      ]
+    },
+    {
+      "name": "Annia",
+      "role": "Coach",
+      "photo": "annia.jpg",
+      "bio": [
+        "Annia has been practicing CrossFit for more than 10 years. She loves that an average person walks in the door not thinking they can do something, and then, given time and proper instruction, they achieve what they once believed was unattainable. She loves the look on their faces, including her own.",
+        "Coaching CrossFit has brought Annia a new respect for the methodology. Trust the process. She hopes to inspire, educate and help people to become a stronger, healthier version of themselves inside and out.",
+        "Annia says people are always surprised to learn that she has 6 children and 3 grandchildren. She uses CrossFit as a way to stay strong for her clan, not just physically but mentally and spiritually as well."
+      ]
+    }
+  ],
+  "learnMorePage": {
+    "title": "Learn more",
+    "intro": "The longer answers. What CrossFit is, how we eat, how a class is put together, and what we get up to outside class.",
+    "sections": [
+      {
+        "title": "What is CrossFit?",
+        "paragraphs": [
+          "CrossFit was founded in 2001 and can be used to accomplish any goal, from improved health to better performance. CrossFit is a tried and true formula that works. It's the formula for everything we do, from forging elite fitness to preventing and reversing chronic disease. It's the inputs that give us the outcomes, the results that have revolutionized an industry and changed millions of lives for the better.",
+          "The components of CrossFit are:"
+        ],
+        "list": [
+          "Constantly varied. CrossFit has some benchmark workouts you'll repeat on occasion, but for the most part every workout is strategically different. This is designed to prepare you for any and all physical tasks life might throw at you, and it also means you'll never be bored.",
+          "Functional movement. Have you ever picked something up off the floor? Sat down in a chair and stood up again? Placed items up on a shelf? If so, you've performed deadlifts, squats and shoulder presses. In CrossFit, we train these types of movements because they are the movements life demands, whether we practice them or not. They are essential to independent living.",
+          "High intensity. No matter what you're looking for from your workouts (feeling better, looking better, sleeping better, being stronger), intensity is the most effective way to get you there. In CrossFit, we focus first on moving well with consistency, and then we work on increasing intensity. But a workout that's intense for one person may not be for another. Intensity is relative, which means the goal is to work hard within the limits of your own physical and psychological capacity, because that's where the results are."
+        ],
+        "link": {
+          "text": "Visit CrossFit.com",
+          "url": "https://www.crossfit.com/"
+        }
+      },
+      {
+        "title": "World-class fitness in 100 words",
+        "paragraphs": [
+          "Eat meat and vegetables, nuts and seeds, some fruit, little starch and no sugar. Keep intake to levels that will support exercise but not body fat. Practice and train major lifts: deadlift, clean, squat, presses, clean and jerk, and snatch. Similarly, master the basics of gymnastics: pull-ups, dips, rope climb, push-ups, sit-ups, presses to handstand, pirouettes, flips, splits and holds. Bike, run, swim, row, etc., hard and fast. Five or six days per week mix these elements in as many combinations and patterns as creativity will allow. Routine is the enemy. Keep workouts short and intense. Regularly learn and play new sports."
+        ],
+        "credit": "Greg Glassman"
+      },
+      {
+        "title": "How a class is structured",
+        "paragraphs": [
+          "Our CrossFit group classes are one hour long and a mix of cardio, strength and mobility. Classes can be modified for all skill levels.",
+          "Most of our programming is done by our experienced coaches. We also provide PRVN Fitness programming to our members.",
+          "Most classes are structured similar to the below:"
+        ],
+        "list": [
+          "Warm-up",
+          "Strength",
+          "WOD (the workout of the day)",
+          "Mobility or accessory work"
+        ],
+        "after": [
+          "On Wednesdays our classes are programmed as partner WODs and on Saturdays they are programmed for teams of three."
+        ],
+        "sample": {
+          "title": "Sample class",
+          "blocks": [
+            {
+              "name": "Strength",
+              "lines": [
+                "Every 2 minutes for 10 minutes:",
+                "5 back squats at 55% of 1 rep max",
+                "5 seated box jumps"
+              ]
+            },
+            {
+              "name": "WOD",
+              "lines": [
+                "5 rounds for time:",
+                "30 double unders",
+                "50 ft single-arm dumbbell overhead walking lunges (35/50)",
+                "15 toes to bar"
+              ]
+            },
+            {
+              "name": "Accessory",
+              "lines": [
+                "3-6-9-12-15",
+                "Russian twist",
+                "Hollow rock",
+                "GHD sit-ups"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Intro to CrossFit",
+        "paragraphs": [
+          "If you are new to CrossFit or haven't been in a while, our Intro to CrossFit series will teach you how to safely do each movement."
+        ]
+      },
+      {
+        "title": "Personal training",
+        "paragraphs": [
+          "Our personal training is offered 1-on-1 or for small groups. This is a great option if your schedule is limited, you have a specific goal or prefer working out alone.",
+          "Personal training: $90/hour. Package of 8: $650 (must be used in 3 months). [PERSONAL TRAINING PRICE: confirm]"
+        ]
+      },
+      {
+        "title": "Nutrition",
+        "paragraphs": [
+          "What to eat and how much is unique to everyone. Our personalized nutrition coaching will help optimize your training so you reach goals faster.",
+          "We follow CrossFit's approach to nutrition. Eat meat and vegetables, nuts and seeds, some fruit, little starch, and no sugar. Keep intake to levels that will support exercise but not body fat.",
+          "These two sentences capture a nutritional approach that, when applied with our workouts, yields incredible health and fitness. By combining the potent training stimulus of constantly varied functional movements executed at high intensity with a sound diet of whole, unprocessed foods eaten in the proper amounts, the results are nothing short of life changing.",
+          "To truly optimize health and fitness, you have to pay attention to what you eat and how much you eat. That starts with choosing high-quality, unprocessed foods and weighing, measuring, and recording your intake. We suggest doing that for at least 30 days. At the end of the first 30 days, you should assess your results: how are your health markers such as body composition, resting heart rate, and blood pressure (among others)? How are your workout scores trending? How do you feel? If needed, you can then adjust what and how much you are eating for best results.",
+          "This type of measured, systematic self-observation driven by real results will be the best guide as to whether you should change any of your eating habits or implement any new diet strategies.",
+          "Overall, diet needs to be customized to each individual based on their physiological response, goals, and other lifestyle factors. The best way to optimize your diet for your specific needs is by carefully tracking inputs (the food you eat) and outputs (workout results and health markers)."
+        ]
+      },
+      {
+        "title": "Events and community",
+        "paragraphs": [
+          "Outside of our traditional CrossFit class, we participate in local CrossFit competitions, host an annual Beach WOD and coordinate group activities such as races and trivia outings."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "line": "CrossFit 239. A CrossFit affiliate for 11 years. 3789 Fowler Street, Fort Myers, FL 33901.",
+    "learnMore": "Learn more about CrossFit, nutrition and how a class works",
+    "gymSoftwareNote": "[GYM SOFTWARE: the current schedule page embeds Zen Planner. Can it book a free class directly?]"
+  }
+}
