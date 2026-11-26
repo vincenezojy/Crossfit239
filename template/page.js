@@ -15,7 +15,8 @@ function pic(ctx, file, alt, opts = {}) {
   const cls = opts.cls ? ` ${opts.cls}` : '';
   if (!src) return `<div class="photo photo-missing${cls}" role="img" aria-label="${esc(alt)}"><span>Photo: ${esc(alt)}</span></div>`;
   const eager = opts.eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"';
-  return `<img class="photo${cls}" src="${esc(src)}" alt="${esc(alt)}"${eager} decoding="async">`;
+  const pos = opts.position ? ` style="object-position:${esc(opts.position)}"` : '';
+  return `<img class="photo${cls}" src="${esc(src)}" alt="${esc(alt)}"${eager}${pos} decoding="async">`;
 }
 
 function stars(rating) {
@@ -71,7 +72,8 @@ function header(ctx, current) {
     <nav class="top-nav" aria-label="Main">
       ${link(`${base}coaches/`, 'Coaches', 'coaches')}
       ${link(`${base}#times`, 'Class times', 'times')}
-      <a class="btn btn-green btn-sm" href="${base}#free-class">${esc(content.home.button)}</a>
+      ${link(`${base}#prices`, 'Prices', 'prices')}
+      <a class="btn btn-black btn-sm" href="${base}#free-class">${esc(content.home.navButton)}</a>
     </nav>
   </div>
 </header>`;
@@ -90,7 +92,7 @@ function footer(ctx) {
         <p><a href="mailto:${esc(g.email)}">${esc(g.email)}</a><br>Phone: ${fmt(g.phone)}</p>
       </div>
       <ul class="foot-links">
-        <li><a href="${base}#free-class">${esc(content.home.button)}</a></li>
+        <li><a href="${base}#free-class">${esc(content.home.navButton)}</a></li>
         <li><a href="${base}coaches/">Coaches</a></li>
         <li><a href="${esc(g.scheduleUrl)}" rel="noopener">Live schedule</a></li>
         <li><a href="${esc(g.instagram)}" rel="noopener">Instagram</a></li>
@@ -125,12 +127,12 @@ function form(ctx) {
   return `
 <section class="sec sec-paper" id="free-class" aria-labelledby="form-title">
   <div class="wrap">
-    <div class="form-card" data-rise>
+    <div class="form-card" data-rise data-title="${esc(f.title)}" data-intro="${esc(f.intro)}" data-button="${esc(f.button)}"${f.dropIn ? ` data-dropin-title="${esc(f.dropIn.title)}" data-dropin-intro="${esc(f.dropIn.intro)}" data-dropin-button="${esc(f.dropIn.button)}"` : ''}>
       <div class="form-intro">
         <h2 id="form-title">${fmt(f.title)}</h2>
         <p class="lede">${fmt(f.intro)}</p>
       </div>
-      <form class="lead" method="post" action="#free-class" data-mode="demo" data-endpoint="" novalidate>
+      <form class="lead" method="post" action="#free-class" data-mode="demo" data-endpoint="" data-send-error="${esc(f.sendError || '')}" novalidate>
         <div class="field">
           <label for="f-name">${esc(f.nameLabel)}</label>
           <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -142,22 +144,26 @@ function form(ctx) {
         <div class="field">
           <label for="f-class">${esc(f.classLabel)}</label>
           <select id="f-class" name="classTime" required>
-            <option value="" selected disabled>Pick a class</option>
+            <option value="" selected disabled>${esc(f.classPlaceholder || 'Pick a class')}</option>
             ${f.classOptions.map((o) => `<option>${esc(o)}</option>`).join('\n            ')}
           </select>
         </div>
+        ${f.dayLabel ? `<div class="field field-day">
+          <label for="f-day">${esc(f.dayLabel)}</label>
+          <input id="f-day" name="day" type="text" autocomplete="off">
+        </div>` : ''}
         <fieldset class="field">
           <legend>${esc(f.experienceLabel)}</legend>
           <div class="chips">
           ${radios}
           </div>
         </fieldset>
-        <p class="form-error" hidden>Please fill in every part so we know who to expect.</p>
+        <p class="form-error" hidden>${esc(f.error || 'Please fill in every part so we know who to expect.')}</p>
         <button class="btn btn-black btn-big" type="submit">${esc(f.button)}</button>
         <p class="form-demo">${esc(f.demoNote)}</p>
       </form>
       <div class="form-done" hidden tabindex="-1">
-        <p class="form-done-title">Done.</p>
+        <p class="form-done-title">${esc(f.successTitle || 'Done.')}</p>
         <p>${fmt(f.success)}</p>
       </div>
     </div>
@@ -184,7 +190,7 @@ function renderHome(ctx) {
         ${ratingLink(ctx, 'rating-hero')}
       </div>
     </div>
-    <div class="hero-pic blob" data-rise>${pic(ctx, h.heroPhoto.file, h.heroPhoto.alt, { eager: true })}</div>
+    <div class="hero-pic blob" data-rise>${pic(ctx, h.heroPhoto.file, h.heroPhoto.alt, { eager: true, position: h.heroPhoto.position })}</div>
   </div>
 </section>`;
 
@@ -197,12 +203,12 @@ function renderHome(ctx) {
         <p>${fmt(h.dropIn.line)}</p>
       </div>
       <dl class="fast-facts">
-        <div><dt>Weekdays</dt><dd>${esc(h.schedule.rows[0].times.join(', '))}</dd></div>
-        <div><dt>Saturday</dt><dd>${esc(h.schedule.rows[1].times.join(', '))}</dd></div>
+        <div class="fast-time"><dt>Weekdays</dt><dd>${esc(h.schedule.rows[0].times.join(', '))}</dd></div>
+        <div class="fast-time"><dt>Saturday</dt><dd>${esc(h.schedule.rows[1].times.join(', '))}</dd></div>
         <div><dt>Drop-in</dt><dd>${fmt(h.dropIn.price)}</dd></div>
         <div><dt>Where</dt><dd><a href="${esc(g.address.mapUrl)}" rel="noopener">${esc(g.address.street)}, ${esc(g.town)}</a></dd></div>
       </dl>
-      <a class="btn btn-green" href="#free-class" data-experience="Just visiting">${esc(h.dropIn.button)} ${arrow}</a>
+      <a class="btn btn-outline" href="#free-class" data-experience="Just visiting">${esc(h.dropIn.button)} ${arrow}</a>
     </div>
   </div>
 </section>`;
@@ -223,6 +229,7 @@ function renderHome(ctx) {
     <p class="lede">${fmt(h.firstClass.intro)}</p>
     <ol class="steps">${steps}
     </ol>
+    ${h.firstClass.introSeries ? `<div class="aside" data-rise><h3>${fmt(h.firstClass.introSeries.title)}</h3><p>${fmt(h.firstClass.introSeries.text)}</p></div>` : ''}
     <p class="center"><a class="btn btn-green btn-big" href="#free-class">${esc(h.firstClass.button)}</a></p>
   </div>
 </section>`;
@@ -294,17 +301,18 @@ function renderHome(ctx) {
   const faces = (h.coachesTeaser.faces || [])
     .map((file, i) => {
       const coach = content.coaches.find((c) => c.photo === file);
-      return `<li>${pic(ctx, file, coach ? `Coach ${coach.name}` : 'Coach', { cls: 'face' })}</li>`;
+      const first = coach ? coach.name.split(' ')[0] : '';
+      return `<li>${pic(ctx, file, coach ? `Coach ${coach.name}` : 'Coach', { cls: 'face' })}${first ? `<span>${esc(first)}</span>` : ''}</li>`;
     })
     .join('');
   const coaches = `
 <section class="sec sec-paper" id="coaches" aria-labelledby="coaches-title">
   <div class="wrap coaches-teaser" data-rise>
-    <ul class="faces" aria-hidden="true">${faces}</ul>
+    <ul class="faces">${faces}</ul>
     <div>
       <h2 id="coaches-title">${fmt(h.coachesTeaser.title)}</h2>
       <p class="lede">${fmt(h.coachesTeaser.text)}</p>
-      <a class="btn btn-green" href="${base}coaches/">${esc(h.coachesTeaser.button)} ${arrow}</a>
+      <a class="link-arrow" href="${base}coaches/">${esc(h.coachesTeaser.button)} ${arrow}</a>
     </div>
   </div>
 </section>`;
@@ -340,12 +348,12 @@ function renderHome(ctx) {
 </section>`;
 
   return (
-    head(ctx, `${g.name}: a friendly CrossFit gym in ${g.town}. First class free.`, `${h.headline} ${h.subline}`, '') +
+    head(ctx, `${g.name}: a friendly CrossFit gym in ${g.town}`, `${h.headline} ${h.subline}`, '') +
     header(ctx, 'home') +
     `<main>` +
     hero +
-    dropIn +
     firstClass +
+    dropIn +
     schedule +
     prices +
     reviews +

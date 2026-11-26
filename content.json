@@ -1,5 +1,5 @@
 {
-  "_help": "Every word and fact on the site lives in this file. Anything in [SQUARE BRACKETS] is a blank that still needs a real answer; it shows on the page as a blank so nobody mistakes it for a fact. Photos are file names from photos/web/. Leave a photo blank (\"\") to get a grey box labelled with what belongs there.",
+  "_help": "Every word and fact on the site lives in this file. Anything in [SQUARE BRACKETS] is a blank that still needs a real answer; it shows on the page as a blank so nobody mistakes it for a fact. Photos are file names from photos/web/; an optional \"position\" (like \"50% 35%\") says which part of a photo to keep when it is cropped. Leave a photo blank (\"\") to get a grey box labelled with what belongs there.",
   "gym": {
     "name": "CrossFit 239",
     "town": "Fort Myers",
@@ -25,15 +25,15 @@
     "url": "https://www.google.com/maps/search/?api=1&query=CrossFit+239+3789+Fowler+Street+Fort+Myers+FL+33901",
     "quotes": [
       {
-        "text": "[REVIEW QUOTE 1]",
+        "text": "[REVIEW QUOTE 1: from someone who was nervous or brand new]",
         "name": "[NAME]"
       },
       {
-        "text": "[REVIEW QUOTE 2]",
+        "text": "[REVIEW QUOTE 2: naming a coach or saying they learned your name]",
         "name": "[NAME]"
       },
       {
-        "text": "[REVIEW QUOTE 3]",
+        "text": "[REVIEW QUOTE 3: from a visitor or long-time member]",
         "name": "[NAME]"
       }
     ]
@@ -46,21 +46,22 @@
       "Your first class is free. Come see if you like us.",
       "A hard workout with people who are glad you came."
     ],
-    "subline": "A friendly CrossFit gym on Fowler Street in Fort Myers. Your first class is free, and a coach walks you through all of it.",
-    "button": "Claim your free class",
+    "subline": "A friendly CrossFit gym on Fowler Street in Fort Myers. A coach walks you through your first class, start to finish.",
+    "button": "Book your free class",
     "heroPhoto": {
-      "file": "d1e9d573-c8c1-4441-8a15-a74e41465fd4.jpg",
-      "alt": "Two members flexing and laughing in front of the Welcome to CrossFit 239 chalkboard"
+      "file": "screen-shot-2023-03-28-at-9-57-47-am.jpg",
+      "alt": "A large group of members gathered for a photo at the gym",
+      "position": "50% 35%"
     },
     "dropIn": {
       "title": "Already do CrossFit? Drop in.",
-      "line": "Visiting Fort Myers or shopping for a new gym. Pick a class and come on by.",
+      "line": "Visiting Fort Myers or shopping for a new gym? Pick a class, let us know, come on by.",
       "price": "$25 a class or $75 a week",
       "button": "Book a drop-in"
     },
     "firstClass": {
       "title": "What your first class is like",
-      "intro": "One hour. No test, no tryout. Here is what actually happens.",
+      "intro": "One hour. No test, no tryout. Here is how it goes.",
       "steps": [
         {
           "title": "Say hi at the door",
@@ -68,18 +69,22 @@
         },
         {
           "title": "Learn the moves",
-          "text": "We warm up together, then the coach walks you through every movement with light weight or none at all. Nothing you are not ready for."
+          "text": "We warm up together, then the coach walks you through every movement with light weight or none at all. A class is a mix of cardio, strength and mobility. Classes can be modified for all skill levels. Nothing you are not ready for."
         },
         {
           "title": "Do the workout, your way",
-          "text": "Everyone does the same workout, scaled to them. You go at your pace, the coach keeps an eye on you, and people cheer when you finish. That part is real."
+          "text": "Everyone does the same workout, scaled to them. You go at your pace, the coach keeps an eye on you, and people cheer when you finish."
         }
       ],
-      "button": "Claim your free class"
+      "button": "Book your first class",
+      "introSeries": {
+        "title": "Rather learn the moves first?",
+        "text": "Our Intro to CrossFit series teaches you how to safely do each movement before you join a class. [INTRO SERIES: when it runs, how many sessions, cost, and who it is best for]"
+      }
     },
     "schedule": {
       "title": "Class times",
-      "intro": "Classes are one hour. Pick any one for your free class.",
+      "intro": "Classes are one hour. Pick any one for your first class.",
       "rows": [
         {
           "days": "Monday to Friday",
@@ -103,13 +108,13 @@
     },
     "prices": {
       "title": "Prices",
-      "intro": "Simple, on purpose. Try a class first, then decide.",
+      "intro": "Try a class first, then decide.",
       "plans": [
         {
           "name": "Membership",
           "price": "$139",
           "per": "a month",
-          "note": "Classes and open gym. The way most people train here."
+          "note": "Classes and open gym."
         },
         {
           "name": "Drop-in",
@@ -124,15 +129,15 @@
           "note": "One-on-one or a small group. [PERSONAL TRAINING PRICE: confirm]"
         }
       ],
-      "also": "Also on offer: a free first class for anyone local, and an Intro to CrossFit series if you want to learn the movements before joining a class."
+      "also": "Also on offer: a free first class [FREE CLASS FOR VISITORS: for locals only, or for anyone?], and an Intro to CrossFit series if you want to learn the movements before joining a class."
     },
     "reviewsSection": {
       "title": "What people say",
       "link": "Read the reviews on Google"
     },
     "coachesTeaser": {
-      "title": "Coaches who remember your name",
-      "text": "Eight coaches who will know your name, your goals and your knee thing by week two.",
+      "title": "Meet the coaches",
+      "text": "Eight coaches who will know your name and your goals.",
       "button": "Meet the coaches",
       "faces": [
         "resized-220910-bhofferphoto-45808.jpg",
@@ -146,8 +151,8 @@
       "text": "Partner workouts on Wednesdays. Teams of three on Saturdays. A beach workout every year, local competitions, races, trivia nights and the occasional dog.",
       "photos": [
         {
-          "file": "screen-shot-2023-03-28-at-9-57-47-am.jpg",
-          "alt": "The whole gym gathered for a group photo"
+          "file": "screen-shot-2023-03-28-at-11-10-38-am.jpg",
+          "alt": "Members gathered outside the gym after the Murph workout on Memorial Day"
         },
         {
           "file": "turkey-trot-large.jpg",
@@ -162,8 +167,8 @@
           "alt": "A member and his dog going for a run"
         },
         {
-          "file": "screen-shot-2023-03-28-at-11-10-38-am.jpg",
-          "alt": "Members doing the Murph workout on Memorial Day"
+          "file": "d1e9d573-c8c1-4441-8a15-a74e41465fd4.jpg",
+          "alt": "Two members flexing and laughing in front of the Welcome to CrossFit 239 chalkboard"
         }
       ],
       "events": [
@@ -198,11 +203,12 @@
       "mapButton": "Open in Google Maps"
     },
     "form": {
-      "title": "Claim your free class",
-      "intro": "Tell us when you want to come and we will have a coach ready for you. No card, no catch.",
+      "title": "Book your class",
+      "intro": "First time? Your first class is free. Already do CrossFit? Drop-ins are $25 a class. Tell us which class and we will have a coach expecting you.",
       "nameLabel": "Your name",
       "phoneLabel": "Your phone",
       "classLabel": "Which class do you want to try?",
+      "classPlaceholder": "Pick a class",
       "classOptions": [
         "Weekday 6:00am",
         "Weekday 8:00am",
@@ -210,24 +216,35 @@
         "Weekday 5:30pm",
         "Weekday 6:30pm",
         "Saturday 9:00am team workout",
+        "Intro to CrossFit series (learn the moves first)",
         "Not sure yet"
       ],
-      "experienceLabel": "Have you done CrossFit before?",
+      "dayLabel": "Which day? (if you know)",
+      "experienceLabel": "Which one are you?",
       "experienceOptions": [
         "New to CrossFit",
         "Done it before",
         "Just visiting"
       ],
-      "button": "Claim my free class",
-      "success": "You are in. Ryker will get back to you [REPLY PROMISE] to confirm your class. Come a few minutes early and we will show you around.",
-      "demoNote": "Demo form. Nothing is sent or stored yet."
-    }
+      "button": "Book my class",
+      "error": "Please fill in every part so we know who to expect.",
+      "sendError": "That did not go through. Please try again, or email the gym.",
+      "successTitle": "Got it.",
+      "success": "Ryker, the owner, will get back to you [REPLY PROMISE] to confirm your class. Come a few minutes early and we will show you around.",
+      "demoNote": "Demo form. Nothing is sent or stored yet.",
+      "dropIn": {
+        "title": "Book a drop-in",
+        "intro": "Tell us which class and we will have a spot and a coach ready. $25 a class or $75 for the week.",
+        "button": "Book my drop-in"
+      }
+    },
+    "navButton": "Book a class"
   },
   "coachesPage": {
     "title": "Meet the coaches",
     "intro": "Our coaches are smart, passionate and dedicated. They are committed to helping our members improve themselves and feel their best, while promoting safety and having fun. Each brings a variety of skill sets and levels of experience, but all share a love for CrossFit and this community.",
     "note": "[COACH LIST: the current site, CrossFit's directory and this week's schedule disagree. Confirm who coaches now and how Ryker and Sarina should be presented.]",
-    "button": "Claim your free class"
+    "button": "Book your first class"
   },
   "coaches": [
     {

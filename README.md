@@ -33,8 +33,14 @@ nobody takes it for a fact. Fill it in or delete it.
   list of paragraphs.
 - `learnMorePage.sections` is the Learn More page. Delete the whole page by
   removing its link from `footer.learnMore`; the page itself does no harm.
-- `home.form` holds the form labels, the class list and the thank-you
-  message.
+- `home.form` holds the form labels, the class list, the optional day
+  field (`dayLabel`; remove it to drop the field), the error and thank-you
+  messages, and `dropIn`: the heading, intro and button the same form shows
+  when someone arrives from "Book a drop-in".
+- `home.button` is the big button; `home.navButton` is the shorter label in
+  the header and footer. Every button points at the one form.
+- A photo entry can carry a `position` such as `"50% 35%"` to say which part
+  of the picture to keep when it is cropped (used for the hero).
 
 ### settings.json
 
