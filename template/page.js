@@ -101,7 +101,7 @@ function footer(ctx) {
       </ul>
     </div>
     ${content.footer.photosNote ? `<p class="foot-small">${fmt(content.footer.photosNote)}</p>` : ''}
-    <p class="foot-small">${fmt(content.footer.gymSoftwareNote)}</p>
+    ${content.footer.gymSoftwareNote ? `<p class="foot-small">${fmt(content.footer.gymSoftwareNote)}</p>` : ''}
     <p class="foot-small">&copy; ${ctx.year} ${esc(g.name)}. Draft preview.</p>
   </div>
 </footer>
@@ -160,7 +160,7 @@ function form(ctx) {
           </div>
         </fieldset>
         <p class="form-error" hidden>${esc(f.error || 'Please fill in every part so we know who to expect.')}</p>
-        <button class="btn btn-black btn-big" type="submit">${esc(f.button)}</button>
+        <button class="btn btn-black btn-big" type="submit">${fmt(f.button)}</button>
         <p class="form-demo">${esc(f.demoNote)}</p>
       </form>
       <div class="form-done" hidden tabindex="-1">
@@ -252,8 +252,8 @@ function renderHome(ctx) {
     <p class="lede">${fmt(h.schedule.intro)}</p>
     <div class="times">${rows}
     </div>
-    <p class="note">${fmt(h.schedule.openGym)}</p>
-    <p><a class="link-arrow" href="${esc(g.scheduleUrl)}" rel="noopener">${esc(h.schedule.scheduleLink)} ${arrow}</a></p>
+    ${h.schedule.openGym ? `<p class="note">${fmt(h.schedule.openGym)}</p>` : ''}
+    <p class="more"><a class="link-arrow" href="${esc(g.scheduleUrl)}" rel="noopener">${esc(h.schedule.scheduleLink)} ${arrow}</a></p>
   </div>
 </section>`;
 

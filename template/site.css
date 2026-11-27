@@ -50,7 +50,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
 
 /* ---------- draft ribbon ---------- */
 .ribbon { position: relative; z-index: 5; padding: .5rem var(--pad); background: var(--black); color: #fff; font: 500 .8125rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
-.ribbon .blank { border-color: var(--green); color: var(--green); }
+.ribbon .blank { border-color: var(--green); color: var(--green); white-space: nowrap; }
 
 /* ---------- header ---------- */
 .top { position: relative; z-index: 4; background: var(--mint); }
@@ -76,6 +76,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
 .btn .ic { flex: none; }
 .link-arrow { display: inline-flex; align-items: center; gap: .35rem; font-weight: 700; color: var(--green-deep); text-decoration: none; }
 .link-arrow:hover { text-decoration: underline; }
+.sec-mint .link-arrow { color: var(--black); text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: .2em; }
 
 /* ---------- sections that curve into each other ---------- */
 main { position: relative; }
@@ -145,6 +146,7 @@ main { position: relative; }
 .sec-mint .pills li { box-shadow: none; }
 .pills-dark li { background: rgb(255 255 255 / .08); color: #fff; box-shadow: inset 0 0 0 2px rgb(255 255 255 / .18); }
 .pills + .note { margin-top: 1.25rem; }
+.more { margin-top: 1.25rem; }
 .times + .note + p { margin-top: 1rem; }
 
 /* ---------- prices ---------- */
@@ -206,7 +208,7 @@ main { position: relative; }
 .form-card { padding: clamp(1.5rem, 5vw, 3rem); border-radius: var(--r-card); background: var(--green); color: var(--black); }
 .form-card .lede { max-width: 30em; }
 .lead { display: grid; gap: 1.1rem; margin-top: 1.75rem; }
-.field label, .field legend { display: block; margin-bottom: .4rem; font-weight: 700; font-size: 1rem; }
+.field label, .field legend { display: block; padding: 0; margin-bottom: .4rem; font-weight: 700; font-size: 1rem; }
 .field input, .field select { width: 100%; min-height: 3.4rem; padding: .6rem 1rem; border: 2px solid transparent; border-radius: var(--r-input); background: var(--paper); color: var(--black); font: 500 1.05rem var(--font); }
 .field select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23121613' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; background-size: 1.2rem; padding-right: 2.8rem; }
 .field input:focus, .field select:focus { outline: none; border-color: var(--black); }
@@ -280,7 +282,7 @@ html.js[data-motion="on"] [data-rise].in { opacity: 1; transform: none; }
 }
 
 /* ---------- narrow phones ---------- */
-@media (max-width: 25.9em) {
+@media (max-width: 25em) {
   .top-nav > .nav-coaches { display: none; }
 }
 
@@ -290,7 +292,8 @@ html.js[data-motion="on"] [data-rise].in { opacity: 1; transform: none; }
   .top-nav { gap: 1.25rem; }
   .top-nav > a:not(.btn) { font-size: 1rem; }
   .top-nav > .btn { display: inline-flex; }
-  .hero-cta { flex-direction: row; align-items: center; gap: 1.5rem; }
+  .hero-cta { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+  .rating span { white-space: nowrap; }
   .hero-cta .btn { width: auto; }
   .fast-facts { grid-template-columns: 1fr 1fr; }
   .fast-facts .fast-time { display: flex; }

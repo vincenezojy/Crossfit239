@@ -103,7 +103,6 @@
           ]
         }
       ],
-      "openGym": "Open gym: Monday to Friday 6 to 10am and 3 to 7:30pm. Saturday 8 to 10am [SATURDAY HOURS: Google says 10:30].",
       "scheduleLink": "See this week's live schedule"
     },
     "prices": {
@@ -129,7 +128,7 @@
           "note": "One-on-one or a small group. [PERSONAL TRAINING PRICE: confirm]"
         }
       ],
-      "also": "Also on offer: a free first class [FREE CLASS FOR VISITORS: for locals only, or for anyone?]."
+      "also": "Your first class is free [FREE CLASS FOR VISITORS: for locals only, or for anyone?]."
     },
     "reviewsSection": {
       "title": "What people say",
@@ -148,7 +147,7 @@
     },
     "community": {
       "title": "It is a gym. It is also a lot of other things.",
-      "text": "Partner workouts on Wednesdays. Teams of three on Saturdays. A beach workout every year, local competitions, races, trivia nights and the occasional dog.",
+      "text": "The workout is one hour. The rest of it looks like this.",
       "photos": [
         {
           "file": "turkey-trot-large.jpg",
@@ -189,7 +188,7 @@
         },
         {
           "days": "Saturday",
-          "times": "8 to 10am [SATURDAY HOURS]"
+          "times": "8 to 10am [SATURDAY HOURS: Google says 10:30]"
         },
         {
           "days": "Sunday",

@@ -70,6 +70,10 @@
     });
   });
   radios.forEach(function (r) {
+    // A tap on a chip is the person's own pick, even on the chip the drop-in button already ticked.
+    r.addEventListener('click', function () {
+      prePicked = '';
+    });
     r.addEventListener('change', function () {
       prePicked = '';
       dressForm(r.value === 'Just visiting' ? 'dropin' : 'default');
