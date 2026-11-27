@@ -64,7 +64,7 @@ function head(ctx, title, description, pathDir) {
 
 function header(ctx, current) {
   const { content, base, assets } = ctx;
-  const link = (href, label, key) => `<a href="${href}"${current === key ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
+  const link = (href, label, key) => `<a class="nav-${key}" href="${href}"${current === key ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
   return `
 <header class="top">
   <div class="wrap top-row">
@@ -73,7 +73,7 @@ function header(ctx, current) {
       ${link(`${base}coaches/`, 'Coaches', 'coaches')}
       ${link(`${base}#times`, 'Class times', 'times')}
       ${link(`${base}#prices`, 'Prices', 'prices')}
-      <a class="btn btn-black btn-sm" href="${base}#free-class">${esc(content.home.navButton)}</a>
+      <a class="btn btn-black btn-sm" href="${base}#free-class">${esc(content.home.navButton || content.home.button)}</a>
     </nav>
   </div>
 </header>`;
@@ -92,7 +92,7 @@ function footer(ctx) {
         <p><a href="mailto:${esc(g.email)}">${esc(g.email)}</a><br>Phone: ${fmt(g.phone)}</p>
       </div>
       <ul class="foot-links">
-        <li><a href="${base}#free-class">${esc(content.home.navButton)}</a></li>
+        <li><a href="${base}#free-class">${esc(content.home.navButton || content.home.button)}</a></li>
         <li><a href="${base}coaches/">Coaches</a></li>
         <li><a href="${esc(g.scheduleUrl)}" rel="noopener">Live schedule</a></li>
         <li><a href="${esc(g.instagram)}" rel="noopener">Instagram</a></li>
@@ -100,6 +100,7 @@ function footer(ctx) {
         <li><a href="${base}learn-more/">${esc(content.footer.learnMore)}</a></li>
       </ul>
     </div>
+    ${content.footer.photosNote ? `<p class="foot-small">${fmt(content.footer.photosNote)}</p>` : ''}
     <p class="foot-small">${fmt(content.footer.gymSoftwareNote)}</p>
     <p class="foot-small">&copy; ${ctx.year} ${esc(g.name)}. Draft preview.</p>
   </div>
@@ -127,12 +128,12 @@ function form(ctx) {
   return `
 <section class="sec sec-paper" id="free-class" aria-labelledby="form-title">
   <div class="wrap">
-    <div class="form-card" data-rise data-title="${esc(f.title)}" data-intro="${esc(f.intro)}" data-button="${esc(f.button)}"${f.dropIn ? ` data-dropin-title="${esc(f.dropIn.title)}" data-dropin-intro="${esc(f.dropIn.intro)}" data-dropin-button="${esc(f.dropIn.button)}"` : ''}>
+    <div class="form-card" data-rise data-title="${esc(fmt(f.title))}" data-intro="${esc(fmt(f.intro))}" data-button="${esc(fmt(f.button))}"${f.dropIn ? ` data-dropin-title="${esc(fmt(f.dropIn.title))}" data-dropin-intro="${esc(fmt(f.dropIn.intro))}" data-dropin-button="${esc(fmt(f.dropIn.button))}"` : ''}>
       <div class="form-intro">
         <h2 id="form-title">${fmt(f.title)}</h2>
         <p class="lede">${fmt(f.intro)}</p>
       </div>
-      <form class="lead" method="post" action="#free-class" data-mode="demo" data-endpoint="" data-send-error="${esc(f.sendError || '')}" novalidate>
+      <form class="lead${f.dayLabel ? ' has-day' : ''}" method="post" action="#free-class" data-mode="demo" data-endpoint="" data-send-error="${esc(f.sendError || '')}" novalidate>
         <div class="field">
           <label for="f-name">${esc(f.nameLabel)}</label>
           <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -150,7 +151,7 @@ function form(ctx) {
         </div>
         ${f.dayLabel ? `<div class="field field-day">
           <label for="f-day">${esc(f.dayLabel)}</label>
-          <input id="f-day" name="day" type="text" autocomplete="off">
+          <input id="f-day" name="day" type="text" autocomplete="off"${f.dayPlaceholder ? ` placeholder="${esc(f.dayPlaceholder)}"` : ''}>
         </div>` : ''}
         <fieldset class="field">
           <legend>${esc(f.experienceLabel)}</legend>
@@ -189,13 +190,14 @@ function renderHome(ctx) {
         <a class="btn btn-green btn-big" href="#free-class">${esc(h.button)}</a>
         ${ratingLink(ctx, 'rating-hero')}
       </div>
+      ${h.dropIn.heroLink ? `<p class="hero-alt"><a class="link-arrow" href="#drop-in">${esc(h.dropIn.heroLink)} ${arrow}</a></p>` : ''}
     </div>
     <div class="hero-pic blob" data-rise>${pic(ctx, h.heroPhoto.file, h.heroPhoto.alt, { eager: true, position: h.heroPhoto.position })}</div>
   </div>
 </section>`;
 
   const dropIn = `
-<section class="sec sec-black fast" aria-labelledby="fast-title">
+<section class="sec sec-black fast" id="drop-in" aria-labelledby="fast-title">
   <div class="wrap">
     <div class="fast-card" data-rise>
       <div class="fast-head">
@@ -206,7 +208,7 @@ function renderHome(ctx) {
         <div class="fast-time"><dt>Weekdays</dt><dd>${esc(h.schedule.rows[0].times.join(', '))}</dd></div>
         <div class="fast-time"><dt>Saturday</dt><dd>${esc(h.schedule.rows[1].times.join(', '))}</dd></div>
         <div><dt>Drop-in</dt><dd>${fmt(h.dropIn.price)}</dd></div>
-        <div><dt>Where</dt><dd><a href="${esc(g.address.mapUrl)}" rel="noopener">${esc(g.address.street)}, ${esc(g.town)}</a></dd></div>
+        <div><dt>Where</dt><dd><a href="${esc(g.address.mapUrl)}" rel="noopener">${esc(g.address.street)}</a></dd></div>
       </dl>
       <a class="btn btn-outline" href="#free-class" data-experience="Just visiting">${esc(h.dropIn.button)} ${arrow}</a>
     </div>

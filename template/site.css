@@ -55,6 +55,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
 /* ---------- header ---------- */
 .top { position: relative; z-index: 4; background: var(--mint); }
 .top-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.25rem; }
+.brand { flex: none; }
 .brand img { width: auto; height: 1.6rem; }
 .top-nav { display: flex; align-items: center; gap: .85rem; }
 .top-nav > a:not(.btn) { font-weight: 700; font-size: .9rem; white-space: nowrap; text-decoration: none; }
@@ -105,6 +106,7 @@ main { position: relative; }
 .stars-on path { fill: var(--green-deep); }
 .sec-green .stars-on path, .sec-black .stars-on path { fill: var(--black); }
 .sec-black .stars-on path { fill: var(--green); }
+.hero-alt { margin-top: 1.1rem; font-size: .95rem; }
 .hero-pic { width: min(100%, 28rem); margin-inline: auto; }
 .hero-pic.blob { aspect-ratio: 5 / 4; }
 .hero-sub { padding-bottom: calc(var(--band) * .7 + var(--curve)); }
@@ -177,7 +179,7 @@ main { position: relative; }
 .faces li { display: grid; justify-items: center; gap: .35rem; font-weight: 700; font-size: .9rem; }
 .faces .face { width: 4.25rem; height: 4.25rem; border-radius: 50%; overflow: hidden; background: #d9dedb; object-fit: cover; }
 .faces .photo-missing { display: grid; min-height: 0; font-size: .6rem; padding: .25rem; }
-.coaches-teaser .btn { margin-top: 1.4rem; }
+.coaches-teaser .link-arrow { margin-top: 1.4rem; }
 
 /* ---------- community ---------- */
 .community-head .lede { color: rgb(255 255 255 / .82); }
@@ -277,6 +279,11 @@ html.js[data-motion="on"] [data-rise].in { opacity: 1; transform: none; }
   .btn:active, .chip:active span { transform: none; }
 }
 
+/* ---------- narrow phones ---------- */
+@media (max-width: 25.9em) {
+  .top-nav > .nav-coaches { display: none; }
+}
+
 /* ---------- wider screens ---------- */
 @media (min-width: 40em) {
   .brand img { height: 1.75rem; }
@@ -318,7 +325,7 @@ html.js[data-motion="on"] [data-rise].in { opacity: 1; transform: none; }
   .form-card { display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; align-items: start; }
   .form-card .lead, .form-card .form-done { margin-top: 0; }
   .lead { grid-template-columns: 1fr 1fr; }
-  .lead:not(:has(.field-day)) .field:nth-child(3), .lead fieldset, .lead .form-error, .lead .btn, .lead .form-demo { grid-column: 1 / -1; }
+  .lead:not(.has-day) .field:nth-child(3), .lead fieldset, .lead .form-error, .lead .btn, .lead .form-demo { grid-column: 1 / -1; }
   .coach-list { gap: 3.5rem; }
   .coach { grid-template-columns: minmax(0, 20rem) 1fr; gap: 3rem; }
   .coach-flip { grid-template-columns: 1fr minmax(0, 20rem); }

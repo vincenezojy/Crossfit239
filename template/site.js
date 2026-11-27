@@ -32,34 +32,46 @@
   }
 
   // The one form serves two visitors. "Book a drop-in" pre-picks "Just visiting" and swaps the
-  // form's heading, intro and button for the drop-in wording; any other way in restores the defaults.
+  // form's heading, intro and button for the drop-in wording; any other way in restores the defaults
+  // and clears that pre-pick (a chip the person picked by hand is left alone). The texts come from
+  // the build already rendered, so a [BLANK] in them keeps its dashed mark.
   var card = document.querySelector('.form-card');
+  var radios = document.querySelectorAll('input[name="experience"]');
+  var prePicked = '';
   function dressForm(variant) {
     if (!card) return;
     var prefix = variant === 'dropin' && card.hasAttribute('data-dropin-title') ? 'data-dropin-' : 'data-';
     var title = card.querySelector('#form-title');
     var intro = card.querySelector('.form-intro .lede');
     var submit = card.querySelector('form.lead button[type="submit"]');
-    if (title) title.textContent = card.getAttribute(prefix + 'title');
-    if (intro) intro.textContent = card.getAttribute(prefix + 'intro');
-    if (submit) submit.textContent = card.getAttribute(prefix + 'button');
+    if (title) title.innerHTML = card.getAttribute(prefix + 'title');
+    if (intro) intro.innerHTML = card.getAttribute(prefix + 'intro');
+    if (submit) submit.innerHTML = card.getAttribute(prefix + 'button');
   }
   document.querySelectorAll('[data-experience]').forEach(function (a) {
     a.addEventListener('click', function () {
       var want = a.getAttribute('data-experience');
-      document.querySelectorAll('input[name="experience"]').forEach(function (r) {
+      radios.forEach(function (r) {
         if (r.value === want) r.checked = true;
       });
+      prePicked = want;
       dressForm(want === 'Just visiting' ? 'dropin' : 'default');
     });
   });
   document.querySelectorAll('a[href$="#free-class"]:not([data-experience])').forEach(function (a) {
     a.addEventListener('click', function () {
+      if (prePicked) {
+        radios.forEach(function (r) {
+          if (r.value === prePicked) r.checked = false;
+        });
+        prePicked = '';
+      }
       dressForm('default');
     });
   });
-  document.querySelectorAll('input[name="experience"]').forEach(function (r) {
+  radios.forEach(function (r) {
     r.addEventListener('change', function () {
+      prePicked = '';
       dressForm(r.value === 'Just visiting' ? 'dropin' : 'default');
     });
   });
@@ -72,6 +84,7 @@
   var done = card.querySelector('.form-done');
   var error = form.querySelector('.form-error');
   var button = form.querySelector('button[type="submit"]');
+  var fillInText = error.textContent;
 
   function values() {
     var exp = form.querySelector('input[name="experience"]:checked');
@@ -94,6 +107,7 @@
     ev.preventDefault();
     var v = values();
     var ok = v.name && v.phone && v.classTime && v.experience;
+    error.textContent = fillInText;
     error.hidden = !!ok;
     if (!ok) {
       var first = !v.name ? form.name : !v.phone ? form.phone : !v.classTime ? form.classTime : form.querySelector('input[name="experience"]');

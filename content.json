@@ -1,5 +1,5 @@
 {
-  "_help": "Every word and fact on the site lives in this file. Anything in [SQUARE BRACKETS] is a blank that still needs a real answer; it shows on the page as a blank so nobody mistakes it for a fact. Photos are file names from photos/web/; an optional \"position\" (like \"50% 35%\") says which part of a photo to keep when it is cropped. Leave a photo blank (\"\") to get a grey box labelled with what belongs there.",
+  "_help": "Every word and fact on the site lives in this file. Anything in [SQUARE BRACKETS] is a blank that still needs a real answer; it shows on the page as a blank so nobody mistakes it for a fact. Photos are file names from photos/web/; an optional \"position\" (like \"30% 50%\") says which part of a photo to keep when it is cropped. Leave a photo blank (\"\") to get a grey box labelled with what belongs there.",
   "gym": {
     "name": "CrossFit 239",
     "town": "Fort Myers",
@@ -50,14 +50,14 @@
     "button": "Book your free class",
     "heroPhoto": {
       "file": "screen-shot-2023-03-28-at-9-57-47-am.jpg",
-      "alt": "A large group of members gathered for a photo at the gym",
-      "position": "50% 35%"
+      "alt": "A large group of members gathered for a photo at the gym"
     },
     "dropIn": {
       "title": "Already do CrossFit? Drop in.",
       "line": "Visiting Fort Myers or shopping for a new gym? Pick a class, let us know, come on by.",
       "price": "$25 a class or $75 a week",
-      "button": "Book a drop-in"
+      "button": "Book a drop-in",
+      "heroLink": "Already do CrossFit? Drop in"
     },
     "firstClass": {
       "title": "What your first class is like",
@@ -129,7 +129,7 @@
           "note": "One-on-one or a small group. [PERSONAL TRAINING PRICE: confirm]"
         }
       ],
-      "also": "Also on offer: a free first class [FREE CLASS FOR VISITORS: for locals only, or for anyone?], and an Intro to CrossFit series if you want to learn the movements before joining a class."
+      "also": "Also on offer: a free first class [FREE CLASS FOR VISITORS: for locals only, or for anyone?]."
     },
     "reviewsSection": {
       "title": "What people say",
@@ -138,7 +138,7 @@
     "coachesTeaser": {
       "title": "Meet the coaches",
       "text": "Eight coaches who will know your name and your goals.",
-      "button": "Meet the coaches",
+      "button": "Read their bios",
       "faces": [
         "resized-220910-bhofferphoto-45808.jpg",
         "sarina-1.jpg",
@@ -151,12 +151,12 @@
       "text": "Partner workouts on Wednesdays. Teams of three on Saturdays. A beach workout every year, local competitions, races, trivia nights and the occasional dog.",
       "photos": [
         {
-          "file": "screen-shot-2023-03-28-at-11-10-38-am.jpg",
-          "alt": "Members gathered outside the gym after the Murph workout on Memorial Day"
-        },
-        {
           "file": "turkey-trot-large.jpg",
           "alt": "Members at the Thanksgiving 5K"
+        },
+        {
+          "file": "screen-shot-2023-03-28-at-11-10-38-am.jpg",
+          "alt": "Members gathered outside the gym for the Murph workout on Memorial Day"
         },
         {
           "file": "dave-and-wynter.jpg",
@@ -220,6 +220,7 @@
         "Not sure yet"
       ],
       "dayLabel": "Which day? (if you know)",
+      "dayPlaceholder": "Tuesday, for example",
       "experienceLabel": "Which one are you?",
       "experienceOptions": [
         "New to CrossFit",
@@ -234,7 +235,7 @@
       "demoNote": "Demo form. Nothing is sent or stored yet.",
       "dropIn": {
         "title": "Book a drop-in",
-        "intro": "Tell us which class and we will have a spot and a coach ready. $25 a class or $75 for the week.",
+        "intro": "Tell us which class and we will have a coach expecting you. $25 a class or $75 for the week.",
         "button": "Book my drop-in"
       }
     },
@@ -441,6 +442,7 @@
   "footer": {
     "line": "CrossFit 239. A CrossFit affiliate for 11 years. 3789 Fowler Street, Fort Myers, FL 33901.",
     "learnMore": "Learn more about CrossFit, nutrition and how a class works",
-    "gymSoftwareNote": "[GYM SOFTWARE: the current schedule page embeds Zen Planner. Can it book a free class directly?]"
+    "gymSoftwareNote": "[GYM SOFTWARE: the current schedule page embeds Zen Planner. Can it book a free class directly?]",
+    "photosNote": "[PHOTOS: these photos are borrowed from the current site. Ryker confirms who may be shown, starting with the big group photo at the top.]"
   }
 }
